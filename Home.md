@@ -63,7 +63,7 @@ Let's kick things off with the server rules.
 * Do not beg, ask or wonder for free items to skip progression.
 * Do not distribute free items without authorization.
 * We want to encourage and build the economy on the server to keep it strong and useful to players.
-* Follow the [shopping district]() rules for more!
+* Follow the [shopping district](https://github.com/landeryt/LanderYTSMP/wiki#42-shopping-district) rules for more!
 
 ### 2.6. Gameplay rules
 * Do not build portal-based farms of any kind.
