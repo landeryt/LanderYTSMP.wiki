@@ -90,12 +90,10 @@ More information about our staff team [here]().
 ---
 # 4. Server Info
 ### 4.1. Joining
-The server IP (as of now) is `landeryt.enviromc.net` and we are running on and only on Minecraft Java 1.20.1. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://94.130.131.50:25741/) of the server here!
+> The server IP (as of now) is `landeryt.enviromc.net` and we are running on and only on Minecraft Java 1.20.1. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://94.130.131.50:25741/) of the server here!
 
 ### 4.2. Shopping district
-As of now (season 5), spawn has build protection, therefore, players submit their build designs in a support ticket on discord, get approved, and pick a spot in spawn area and starts their business.
-
-#### HOWEVER
+> As of now (season 5), spawn has build protection, therefore, players submit their build designs in a support ticket on discord, get approved, and pick a spot in spawn area and starts their business.
 
 From season 6 on, the LanderYT SMP will experience an adaptation of [Hermitcraft Season 10](https://hermitcraft.fandom.com/wiki/Season_10)'s Shop Permit system!
 
@@ -122,5 +120,22 @@ Players are free to trade their permits with one another, however, change of own
 
 Players inactive (chatting in discord might keep you off the hook) for no reason for 30 days will lose their right to prevent BIN purchases of their permits. This means if an inactive player owns a permit, you can still BIN it.
 
+# 5. Joining The Game
+After logging onto the server for the first time, here are a couple more things to bear in mind.
+### 5.1. SMP World
+This is our normal gameplay world, consisting of the overworld, the nether and the end. As of season 5, all 3 dimensions are open, however, the end is restricted to the main island due to lack of server storage. As you can see, season 5 has 3 useful commands: /spawn, /sethome and /home, which are self-explanatory. Season 5 spawn has build protection.
+
+When season 6 rolls around, the overworld and the nether will be opened immediately, the end will remain closed for some time to prepare for the server dragon fight. One big change of season 6 is the fact that /spawn will remain the only useful command. This is an effort from us to encourage more vanilla gameplay. Season 6 spawn no longer has build protection.
+
+### 5.2. Creative World
+This is the world where we host most server events and design our builds. Players have creative mode here and they can experiment with certain builds and styles before tackling it in the survival world. 
+
+> Please do note that all server rules still apply in the creative world.
+
+---
+
+# 6. Plugins and Datapacks
+
+> That's right, this is what you have been waiting for. As of season 5, here are all of our plugins and datapacks. This list is subject to change occasionally.
 
 
