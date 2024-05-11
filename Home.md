@@ -80,6 +80,8 @@ Let's kick things off with the server rules.
 
 # 3. Staff Team & Support
 ### 3.1. Staff Team
-> We used to have a lot more staff before the server became whitelisted.
+> We used to have a lot more staff members before the server became whitelisted. Currently, at the top we have me - LanderYT, the owner. We also got a moderator - shallowcreek. We also have some honorary members.
+
+More information about our staff team [here]().
 
 
