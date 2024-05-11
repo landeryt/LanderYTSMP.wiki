@@ -152,3 +152,17 @@ This is the world where we host most server events and design our builds. Player
 * Track statistics/track raw statistics - Tracks a lot more statistics than the vanilla client offers. Currently only used for displaying deaths in TAB.
 * Unlock all recipes - Players can find crafting recipes for all items immediately on join.
 * Wandering trades, hermit edition - Wandering traders offer not only mini block heads but also hermit heads.
+
+### Plugins
+
+* ChatFilter - Prevents players from saying really bad words.
+* CoreProtect - Adds moderation commands and helps track griefing through logs.
+* DiscordSRV - Allows players to chat ingame with players on Discord. #ingame-chat
+* Essentials - Adds a lot of useful features (mostly to the staff team) such as /smite >:) or /spawn.
+* GSit - Allows players to sit, lay down and crawl.
+* InvisibleFrames - Allows invisible item frames. Shift-right-click to turn an item frame invisible/visible.
+* LuckPerms - Permissions plugin to have different roles on the server.
+* Multiverse Core - Holds the files for the different worlds. For example: Creative and SMP worlds.
+* Multiverse Inventories - Makes sure inventories are kept separate for the creative and SMP world.
+* Multiverse Portals - Allows us to create portals to travel between multiverse worlds.
+* Multiverse Nether Portals - Disallows the exploit in the creative world where you can transport items via portals into the SMP world.
