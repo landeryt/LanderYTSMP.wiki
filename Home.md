@@ -140,7 +140,6 @@ This is the world where we host most server events and design our builds. Player
 * AFK display - Grays out the player's nametag when they are AFK.
 * Anti enderman grief + Anti ghast grief.
 * Armor statues - Adds a unique book to the game, which allows players to alter the properties of armor stands in survival. [Tutorial](https://www.youtube.com/watch?v=nV9-_RacnoI).
-* Crafting Tweaks - Certain items such as bread or paper can be crafted in the 2x2 crafting menu.
 * Coordinates HUD - Adds coordinates and a clock to a player's action bar.
 * Custom nether portals - Players are able to ignite nether portals with any shape and size they’d like (at least 10 obby), along with crying obsidian support.
 * Fast leaf decay
@@ -149,8 +148,10 @@ This is the world where we host most server events and design our builds. Player
 * Nether portal coords - Helps calculate and convert nether to overworld coordinates and vice versa.
 * Player head drops - Players drop their own head on PvP deaths, even against themselves!
 * Real time clock - Displays current ingame time.
+* Straight to shapeless - Certain items such as bread or paper can be crafted in the 2x2 crafting menu.
 * Track statistics/track raw statistics - Tracks a lot more statistics than the vanilla client offers. Currently only used for displaying deaths in TAB.
 * Unlock all recipes - Players can find crafting recipes for all items immediately on join.
+* Universal Dye - Allows a player to dye any dyeable block to another colour, even if it's already another colour.
 * Wandering trades, hermit edition - Wandering traders offer not only mini block heads but also hermit heads.
 
 ### Plugins
@@ -160,9 +161,20 @@ This is the world where we host most server events and design our builds. Player
 * DiscordSRV - Allows players to chat ingame with players on Discord. #ingame-chat
 * Essentials - Adds a lot of useful features (mostly to the staff team) such as /smite >:) or /spawn.
 * GSit - Allows players to sit, lay down and crawl.
+* I'm here, get moving - Stops the world time when no one's online, Lander's plugin fork :D.
 * InvisibleFrames - Allows invisible item frames. Shift-right-click to turn an item frame invisible/visible.
 * LuckPerms - Permissions plugin to have different roles on the server.
 * Multiverse Core - Holds the files for the different worlds. For example: Creative and SMP worlds.
 * Multiverse Inventories - Makes sure inventories are kept separate for the creative and SMP world.
 * Multiverse Portals - Allows us to create portals to travel between multiverse worlds.
 * Multiverse Nether Portals - Disallows the exploit in the creative world where you can transport items via portals into the SMP world.
+* OpenInv - Allows staff team to access offline players' inventories and enderchests.
+* PL-Hide - Hides plugins, which, ironically, are being disclosed here.
+* PlaceholderAPI + ProtocolLib - 2 useful plugins that other plugins depend on.
+* Shopkeepers - Makes custom villager NPCs for special trades.
+* Simple Voice Chat - An optional feature for players interested in proximity chat. [Download](https://modrinth.com/plugin/simple-voice-chat/versions).
+* Single Player Sleep - Even though the vanilla gamerule allows this already, this announces the sleeping player, as well as adds the option to cancel the sleep only in special conditions.
+* Squaremap - The map plugin for the server. A lightweight Dynmap plugin. [Map here](http://94.130.131.50:25741/).
+* SuperbVote + NuVotifier - Allows voting which help the server be seen by more people, while rewarding voters in the process.
+* Vault - A ton of plugins have this plugin as a dependency.
+* Worldedit + Worldguard - Allows faster modification of the world, exclusive to the owner and admins.
