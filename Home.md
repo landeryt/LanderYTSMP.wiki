@@ -248,5 +248,5 @@ This is the world where we host most server events and design our builds. Player
 > As of season 5, we host small, spontaneous events whenever the server is relatively populated, me - LanderYT is online and in the mood for it. We apologize for the inconsistency and unpredictability of our events. 
 > If you're interested in events, get yourself an @Events role in #role-choices to be informed about spontaneous events.
 
-##### I found [items], what do I do?
+**I found [items], what do I do?**
 > Please do not take, use or borrow anything that doesn't belong to you.
