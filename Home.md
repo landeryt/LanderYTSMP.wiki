@@ -4,8 +4,8 @@ Here you will learn how to navigate the discord and the minecraft server. Let's 
 
 # **Table of Contents**
 1. [Introduction](https://github.com/landeryt/LanderYTSMP/wiki#1-introduction)
-2. [Rules](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#2-rules)  
-    2.1. [Common courtesy](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#21-common-courtesy)  
+2. [Rules](https://github.com/landeryt/LanderYTSMP/wiki#2-rules)  
+    2.1. [Common courtesy](https://github.com/landeryt/LanderYTSMP/wiki#21-common-courtesy)  
     2.2. [No abuse](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#22-no-abuse)  
     2.3. [No unwanted combat](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#23-no-unwanted-combat)  
     2.4. [No property damage](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#24-no-property-damage)  
