@@ -182,71 +182,71 @@ This is the world where we host most server events and design our builds. Player
 
 # 7. FAQ
 
-#### What version is the server on?
+##### What version is the server on?
 > 1.20.1 as of now, we will update to 1.21 in season 6.
 
-#### What is the server difficulty?
+##### What is the server difficulty?
 > Hard mode. This ensures villagers have a 100% cure rate, as well as some other minor details.
 
-#### Where is the server hosted?
+##### Where is the server hosted?
 > As of season 5, Germany. We apologise if you have bad ping and/or cannot to our server at all/times.
 
-#### Can I play on the server if I have a cracked version of the game?
+##### Can I play on the server if I have a cracked version of the game?
 > No. You need a real, legitimate copy of Minecraft Java edition.
 
-#### How can I donate money to the server?
+##### How can I donate money to the server?
 > Please check out the #donations channel on our server.
 
-#### What is the mob despawn Radius?
+##### What is the mob despawn Radius?
 > 128 hard, 32 soft. 
 
-#### Can I have the world seed?
+##### Can I have the world seed?
 > No, this is a survival server, knowing the seed would not be fair to everyone! Knowing the seed could be exploited to gain resources unfairly.
 
-#### Can I make content on the LanderYT SMP?
+##### Can I make content on the LanderYT SMP?
 > YES! I love meeting fellow content creators on my server. Check out #streams-and-uploads in our discord server. If you join a voice chat or proximity chat while streaming, make sure to let everyone know you are.
 
-#### When will you update to Minecraft X.X.X?
+##### When will you update to Minecraft X.X.X?
 > We are aware always aware of the latest Minecraft versions, and we are watching the snapshot videos to see how it would work for our server. We can't update to the latest Minecraft version until all the backend stuff that keeps the server running smoothly is updated, so please don't ask to update when its released. We will update if and when we are ready.
 
 > Furthermore, seeing as we don't support ViaVersion (as of now), unless it's a major update or an important minor update, we won't tinker with the new versions.
 
-#### When/How often do you reset the world?
+##### When/How often do you reset the world?
 > We are a community-driven survival game. We want to ensure the community has as much a say in how this server runs as the staff team. Big decisions like world resets will be put up for a vote for all community members. But we do usually go for 9 months to a year per world, updates depending. Ironically, season 5 is the only season to ever achieve this duration.
 
-#### My friend would like to join, what do I do?
+##### My friend would like to join, what do I do?
 > If one of your friends are interested in joining, invite them to our discord server and guide them with the application procedures. Otherwise, they can contact the staff team and we are more than happy to help :D.
 
-#### Can I appeal a ban/mute?
+##### Can I appeal a ban/mute?
 > Maybe. It really depends on the severity of your offense. We feel MOSTLY everyone has the opportunity to change and grow and are willing to hear you out.
 
-#### Is there a public XP farm?
+##### Is there a public XP farm?
 > As of season 5, you can go to the end dimension and use our public enderman farm!
 
-#### Can I make my farm public?
+##### Can I make my farm public?
 > Most of the time, no. This is usually against the rules about progression.
 
-#### Is there a public marketplace?
+##### Is there a public marketplace?
 > As of season 5, we have shops scattered all around the spawn area of the server. Simply purchase your items from the containers and leave your payment in the specified area.
 
-#### Can I /set home?
+##### Can I /set home?
 > As of season 5, yes. However, this feature will disappear in season 5 (the 1.21 update), as we want to encourage vanilla gameplay.
 
-#### Are we allowed to use TNT, sand, string, carpet... dupers?
+##### Are we allowed to use TNT, sand, string, carpet... dupers?
 > Dupers that do not give any saveable items are allowed, but please do not leave your TNT dupers running non-stop, they do cause lag.
 
-#### Can we use auto clickers?
+##### Can we use auto clickers?
 > You are allowed to use an auto clicker for AFK farms, but not one that auto targets, during any games or events or against other players.
 
-#### How do I become a staff member?
+##### How do I become a staff member?
 > Check out #join-staff on discord.
 
-#### Can I use [insert-name] mod/client?
+##### Can I use [insert-name] mod/client?
 > Please check with our staff team before attempting to use such modifications. Use at your own risk. 
 
-#### How often are events?
+##### How often are events?
 > As of season 5, we host small, spontaneous events whenever the server is relatively populated, me - LanderYT is online and in the mood for it. We apologize for the inconsistency and unpredictability of our events. 
 > If you're interested in events, get yourself an @Events role in #role-choices to be informed about spontaneous events.
 
-#### I found [items], what do I do?
+##### I found [items], what do I do?
 > Please do not take, use or borrow anything that doesn't belong to you.
