@@ -1,32 +1,32 @@
 # **Welcome to the LanderYT SMP wiki!**
 
-Here you will learn how to navigate the discord and the minecraft server. Let's start off wit the frequently ask questions; click below to be taken to any desired pages.
+Here you will learn how to navigate the discord and the minecraft server. Let's start off with the frequently asked questions; click below to be taken to any desired pages.
 
 # **Table of Contents**
-1. [Introduction]()
-2. [Rules]()  
-    2.1. [Common courtesy]()  
-    2.2. [No abuse]()  
-    2.3. [No unwanted combat]()  
-    2.4. [No property damage]()  
-    2.5. [Encourage the economy]()  
-    2.6. [Gameplay rules]()  
-3. [Staff Team & Support]()  
-    3.1. [Staff Team]()  
-    3.2. [Staff Support]()  
-4. [Server Info]()  
-    4.1. [Joining]()  
-    4.2. [Shopping District]()  
-5. [Joining the game]()  
-    5.1. [SMP World]()  
-    5.2. [Creative World]()  
-6. [Plugins and Datapacks]()  
-7. [FAQ]()   
+1. [Introduction](https://github.com/landeryt/LanderYTSMP/wiki#1-introduction)
+2. [Rules](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#2-rules)  
+    2.1. [Common courtesy](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#21-common-courtesy)  
+    2.2. [No abuse](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#22-no-abuse)  
+    2.3. [No unwanted combat](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#23-no-unwanted-combat)  
+    2.4. [No property damage](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#24-no-property-damage)  
+    2.5. [Encourage the economy](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#25-encourage-the-economy)  
+    2.6. [Gameplay rules](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#26-gameplay-rules)  
+3. [Staff Team & Support](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#3-staff-team--support)  
+    3.1. [Staff Team](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#31-staff-team)  
+    3.2. [Staff Support](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#32-staff-support)  
+4. [Server Info](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#4-server-info)  
+    4.1. [Joining](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#41-joining)  
+    4.2. [Shopping District](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#42-shopping-district)  
+5. [Joining the game](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#5-joining-the-game)  
+    5.1. [SMP World](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#51-smp-world)  
+    5.2. [Creative World](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#52-creative-world)  
+6. [Plugins and Datapacks](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#6-plugins-and-datapacks)  
+7. [FAQ](https://github.com/landeryt/LanderYTSMP/wiki/Home/_edit#7-faq)   
 
 ----
 
 # 1. **Introduction**
-Welcome to the LanderYT SMP! I know this is overwhelming, and I believe only nerds like you and me make it to this wiki page, but here we are! In this guide we will explain everything you need to know about the discord and minecraft server, if you need some clarification or have additional questions check the FAQ or ask a staff member.
+Welcome to the LanderYT SMP! I know this is overwhelming, and I believe only nerds like you and I make it to this wiki page, but here we are! In this guide we will explain everything you need to know about the discord and minecraft server, if you need some clarification or have additional questions check the FAQ or ask a staff member.
 
 Let's kick things off with the server rules.
 
