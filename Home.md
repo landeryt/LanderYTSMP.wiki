@@ -92,4 +92,12 @@ More information about our staff team [here]().
 ### 4.1. Joining
 The server IP (as of now) is `landeryt.enviromc.net` and we are running on and only on Minecraft Java 1.20.1. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://94.130.131.50:25741/) of the server here!
 
+### 4.2. Shopping district
+As of now (season 5), spawn has build protection, therefore, players submit their build designs in a support ticket on discord, get approved, and pick a spot in spawn area and starts their business.
+
+#### HOWEVER
+
+From season 6 on, the LanderYT SMP will experience an adaptation of [Hermitcraft Season 10](https://hermitcraft.fandom.com/wiki/Season_10)'s Shop Permit system!
+
+
 
