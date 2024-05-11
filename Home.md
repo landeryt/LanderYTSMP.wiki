@@ -15,6 +15,8 @@ Here you will learn how to navigate the discord and the minecraft server. Let's 
     3.1. [Staff Team]()  
     3.2. [Staff Support]()  
 4. [Server Info]()  
+    4.1. [Joining]()  
+    4.2. [Shopping District]()  
 5. [Joining the game]()  
     5.1. [SMP World]()  
     5.2. [Creative World]()  
@@ -25,5 +27,59 @@ Here you will learn how to navigate the discord and the minecraft server. Let's 
 
 ----
 
+# 1. **Introduction**
+Welcome to the LanderYT SMP! I know this is overwhelming, and I believe only nerds like you and me make it to this wiki page, but here we are! In this guide we will explain everything you need to know about the discord and minecraft server, if you need some clarification or have additional questions check the FAQ or ask a staff member.
+
+Let's kick things off with the server rules.
+
+---
+
+# 2. **Rules**  
+### 2.1. Common courtesy
+* Be kind when talking to others.
+* Refrain from using offensive terms. If you think it might hurt someone, don't say it.
+* We allow swearing, but only do so at a respectful level.
+* Talking about racial, political, homophobic, or religious topics.
+* No complaining about the server.
+
+### 2.2. No abuse
+* Use hacked clients.
+* Abuse any game bugs, hacks or exploits that may make the game easier.
+* X-raying and math-raying.
+* Use light/chunk load exploits.
+* Duping machines are not allowed (except for TNT dupers).
+
+### 2.3. No unwanted combat
+* Don’t attack a player without consent to fight.
+* Don’t set up intentional traps that may kill a player.
+
+### 2.4. No property damage
+* Do not borrow items from players without permission.
+* Do not temporarily take a item from a shop and then replacing it.
+* No theft of any kind.
+* Do not use people's amenities such as farms, villagers or resources without permission.
+* Do not grief or cause property damage of any kind.
+* No unauthorized modification of spawn area.
+
+### 2.5. Encourage the economy
+* Do not beg, ask or wonder for free items to skip progression.
+* Do not distribute free items without authorization.
+* We want to encourage and build the economy on the server to keep it strong and useful to players.
+* Follow the [shopping district]() rules for more!
+
+### 2.6. Gameplay rules
+* Do not build portal-based farms of any kind.
+* No big raid farms, shulker farms or afk fishing farms.
+* Do not attempt to speedrun the game, it's ugly.
+* Do not build near someone else's base without permission. 
+* Make sure to add an on/off switch to as many farms as possible.
+* Do not build your base near spawn area.
+* No unauthorized breaking of blaze spawners.
+
+---
+
+# 3. Staff Team & Support
+### 3.1. Staff Team
+> We used to have a lot more staff before the server became whitelisted.
 
 
