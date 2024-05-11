@@ -89,5 +89,7 @@ More information about our staff team [here]().
 
 ---
 # 4. Server Info
+### 4.1. Joining
+The server IP (as of now) is `landeryt.enviromc.net` and we are running on and only on Minecraft Java 1.20.1. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://94.130.131.50:25741/) of the server here!
 
 
