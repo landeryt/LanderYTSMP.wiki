@@ -21,9 +21,7 @@ Here you will learn how to navigate the discord and the minecraft server. Let's 
     5.1. [SMP World]()  
     5.2. [Creative World]()  
 6. [Plugins and Datapacks]()  
-7. [FAQ]()  
-    7.1. [Server FAQ]()  
-    7.2. [Plugin/Datapack FAQ]()  
+7. [FAQ]()   
 
 ----
 
@@ -138,4 +136,19 @@ This is the world where we host most server events and design our builds. Player
 
 > That's right, this is what you have been waiting for. As of season 5, here are all of our plugins and datapacks. This list is subject to change occasionally.
 
-
+### Datapacks
+* AFK display - Grays out the player's nametag when they are AFK.
+* Anti enderman grief + Anti ghast grief.
+* Armor statues - Adds a unique book to the game, which allows players to alter the properties of armor stands in survival. [Tutorial](https://www.youtube.com/watch?v=nV9-_RacnoI).
+* Crafting Tweaks - Certain items such as bread or paper can be crafted in the 2x2 crafting menu.
+* Coordinates HUD - Adds coordinates and a clock to a player's action bar.
+* Custom nether portals - Players are able to ignite nether portals with any shape and size they’d like (at least 10 obby), along with crying obsidian support.
+* Fast leaf decay
+* Fishing Extended - Enhances the fishing experience with a bigger variety of loot, but nothing gamebreaking.
+* More mob heads - Most mobs have a chance to drop their own head on combat death. See the rates [here](https://wiki.vanillatweaks.net/More_Mob_Heads).
+* Nether portal coords - Helps calculate and convert nether to overworld coordinates and vice versa.
+* Player head drops - Players drop their own head on PvP deaths, even against themselves!
+* Real time clock - Displays current ingame time.
+* Track statistics/track raw statistics - Tracks a lot more statistics than the vanilla client offers. Currently only used for displaying deaths in TAB.
+* Unlock all recipes - Players can find crafting recipes for all items immediately on join.
+* Wandering trades, hermit edition - Wandering traders offer not only mini block heads but also hermit heads.
