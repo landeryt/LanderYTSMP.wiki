@@ -37,7 +37,7 @@ Let's kick things off with the server rules.
 * Be kind when talking to others.
 * Refrain from using offensive terms. If you think it might hurt someone, don't say it.
 * We allow swearing, but only do so at a respectful level.
-* Talking about racial, political, homophobic, or religious topics.
+* No talking about racial, political, homophobic, or religious topics.
 * No complaining about the server.
 
 ### 2.2. No abuse
