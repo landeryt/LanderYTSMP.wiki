@@ -253,3 +253,6 @@ This is the world where we host most server events and design our builds. Player
 
 **I found [items], what do I do?**
 > Please do not take, use or borrow anything that doesn't belong to you.
+
+**Can I team with anyone?**
+> Please navigate to #team-up channel to try your luck. But frankly, I don't fancy your chances.
