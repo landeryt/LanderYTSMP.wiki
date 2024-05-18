@@ -39,6 +39,7 @@ Let's kick things off with the server rules.
 * We allow swearing, but only do so at a respectful level.
 * No talking about racial, political, homophobic, or religious topics.
 * No complaining about the server.
+* No mini, micro modding. Players can show each other around, but when it comes to issues involving staff, please be on standby instead of stepping in, especially when it's unclear in the rules.
 
 ### 2.2. No abuse
 * Use hacked clients.
