@@ -56,6 +56,7 @@ Let's kick things off with the server rules.
 * Do not temporarily take a item from a shop and then replacing it.
 * No theft of any kind.
 * Do not use people's amenities such as farms, villagers or resources without permission.
+* Note: Breaking and replanting crops are allowed.
 * Do not grief or cause property damage of any kind.
 * No unauthorized modification of spawn area.
 
