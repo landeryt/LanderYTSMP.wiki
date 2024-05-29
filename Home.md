@@ -193,13 +193,13 @@ This is the world where we host most server events and design our builds. Player
 # 7. FAQ
 
 **What version is the server on?**
-> 1.20.1 as of now, we will update to 1.21 in season 6.
+> 1.21.
 
 **What is the server difficulty?**
 > Hard mode. This ensures villagers have a 100% cure rate, as well as some other minor details.
 
 **Where is the server hosted?**
-> As of season 5, Germany. We apologise if you have bad ping and/or cannot to our server at all/times.
+> Germany. We apologise if you have bad ping and/or cannot to our server at all/times.
 
 **Can I play on the server if I have a cracked version of the game?**
 > No. You need a real, legitimate copy of Minecraft Java edition.
