@@ -122,7 +122,7 @@ Players can pay a more hefty price for a permit of their choice. Only applies fo
 * Dirt tier: 10 diamonds
 * Iron tier: 20 diamonds
 * Gold tier: 40 diamonds
-* Diamond tier: 100 diamonds
+* Diamond tier: 100 diamonds. For diamond tier BINs, you may not use this option until 1 month after season 6 launches, for fair-play reasons.
 
 Players are free to trade their permits with one another, however, change of ownership must be reported to me (LanderYT) so I can update the spreadsheet.
 
