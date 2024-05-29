@@ -11,6 +11,7 @@ Here you will learn how to navigate the discord and the minecraft server. Let's 
     2.4. [No property damage](https://github.com/landeryt/LanderYTSMP/wiki#24-no-property-damage)  
     2.5. [Encourage the economy](https://github.com/landeryt/LanderYTSMP/wiki#25-encourage-the-economy)  
     2.6. [Gameplay rules](https://github.com/landeryt/LanderYTSMP/wiki#26-gameplay-rules)  
+    2.7. [Season 6 spawn regulations](https://github.com/landeryt/LanderYTSMP/wiki#27-season-6-spawn-regulations)
 3. [Staff Team & Support](https://github.com/landeryt/LanderYTSMP/wiki#3-staff-team--support)  
     3.1. [Staff Team](https://github.com/landeryt/LanderYTSMP/wiki#31-staff-team)  
     3.2. [Staff Support](https://github.com/landeryt/LanderYTSMP/wiki#32-staff-support)  
