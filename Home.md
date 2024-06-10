@@ -48,6 +48,7 @@ Let's kick things off with the server rules.
 * X-raying and math-raying.
 * Use light/chunk load exploits.
 * Duping machines are not allowed (except for TNT dupers).
+* Lagging the server in any way.
 
 ### 2.3. No unwanted combat
 * Don’t attack a player without consent to fight.
@@ -56,11 +57,10 @@ Let's kick things off with the server rules.
 ### 2.4. No property damage
 * Do not borrow items from players without permission.
 * Do not temporarily take a item from a shop and then replacing it.
-* No theft of any kind.
-* Do not use people's amenities such as farms, villagers or resources without permission.
-* Note: Breaking and replanting crops are allowed.
-* Do not grief or cause property damage of any kind.
-* No unauthorized modification of spawn area.
+* No theft of any kind, even if it's abandoned.
+* Do not use people's amenities such as farms, villagers or resources without permission. Note: Breaking and replanting crops are allowed.
+* Do not grief or cause property damage of any kind without permission.
+* No unauthorized modification of spawn area. Anyone interested in constructing a building at spawn must get permission from the staff team.
 
 ### 2.5. Encourage the economy
 * Do not beg, ask or wonder for free items to skip progression.
@@ -72,9 +72,9 @@ Let's kick things off with the server rules.
 * Do not build portal-based farms of any kind.
 * No big raid farms, shulker farms or afk fishing farms.
 * Do not attempt to speedrun the game, it's ugly.
-* Do not build near someone else's base without permission. 
+* Do not build too close to someone else's base without permission. 
 * Make sure to add an on/off switch to as many farms as possible.
-* Do not build your base near spawn area.
+* Do not build your base near spawn area. 
 * No unauthorized breaking of blaze spawners.
 
 ### 2.7. Season 6 spawn regulations
@@ -98,10 +98,10 @@ More information about our staff team [here]().
 ---
 # 4. Server Info
 ### 4.1. Joining
-> The server IP (as of now) is `landeryt.enviromc.net` and we are running on and only on Minecraft Java 1.20.1. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://94.130.131.50:25741/) of the server here!
+> The server IP (as of now) is `landeryt.enviromc.net` and we are running on and only on Minecraft Java 1.20.1. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://45.143.198.197:25692/) of the server here!
 
 ### 4.2. Shopping district
-> As of now (season 5), spawn has build protection, therefore, players submit their build designs in a support ticket on discord, get approved, and pick a spot in spawn area and starts their business.
+> Players submit their build designs in a support ticket on discord, get approved, and pick a spot in spawn area and starts their business. Our only allowed currency is Diamonds.
 
 From season 6 on, the LanderYT SMP will experience an adaptation of [Hermitcraft Season 10](https://hermitcraft.fandom.com/wiki/Season_10)'s Shop Permit system!
 
@@ -110,7 +110,7 @@ List of permits can be seen [here](https://docs.google.com/spreadsheets/d/15pjWg
 There are currently 2 ways to obtain shop permits:
 
 ##### Random Permit:
-Players will pay diamonds to roll for a permit of their preferred tier. Multiple people can have the same permit if they somehow all get it from the roll. Random permits will have a cooldown of 1 week per player.
+Players will pay diamonds to roll for a permit of their preferred tier. Multiple people can have the same permit if they somehow all get it from the roll. Random permits will have a cooldown of 1 week per player/team.
 * Dirt tier: 5 diamonds
 * Iron tier: 10 diamonds
 * Gold tier: 20 diamonds
@@ -131,12 +131,10 @@ Players inactive (chatting in discord might keep you off the hook) for no reason
 # 5. Joining The Game
 After logging onto the server for the first time, here are a couple more things to bear in mind.
 ### 5.1. SMP World
-This is our normal gameplay world, consisting of the overworld, the nether and the end. As of season 5, all 3 dimensions are open, however, the end is restricted to the main island due to lack of server storage. As you can see, season 5 has 3 useful commands: /spawn, /sethome and /home, which are self-explanatory. Season 5 spawn has build protection.
-
-When season 6 rolls around, the overworld and the nether will be opened immediately, the end will remain closed for some time to prepare for the server dragon fight. One big change of season 6 is the fact that /spawn will remain the only useful command. This is an effort from us to encourage more vanilla gameplay. Season 6 spawn no longer has build protection.
+When season 6 rolls around, the overworld and the nether will be opened immediately, the end will remain closed for some time to prepare for the server dragon fight. One big change of season 6 is that /spawn will remain the only useful command. This is an effort from us to encourage more vanilla gameplay. Season 6 spawn no longer has build protection.
 
 ### 5.2. Creative World
-This is the world where we host most server events and design our builds. Players have creative mode here and they can experiment with certain builds and styles before tackling it in the survival world. 
+This is the world where we host most server events and design our builds. Players have creative mode here and they can experiment with certain builds and styles before tackling it in the survival world. Please do not attempt to lag the server in the creative world, or abuse of any kind.
 
 > Please do note that all server rules still apply in the creative world.
 
@@ -221,7 +219,7 @@ This is the world where we host most server events and design our builds. Player
 **When will you update to Minecraft X.X.X?**
 > We are aware always aware of the latest Minecraft versions, and we are watching the snapshot videos to see how it would work for our server. We can't update to the latest Minecraft version until all the backend stuff that keeps the server running smoothly is updated, so please don't ask to update when its released. We will update if and when we are ready.
 
-> Furthermore, seeing as we don't support ViaVersion (as of now), unless it's a major update or an important minor update, we won't tinker with the new versions.
+> Furthermore, seeing as we don't support ViaVersion, unless it's a major update or an important minor update, we won't tinker with the new versions.
 
 **When/How often do you reset the world?**
 > We are a community-driven survival game. We want to ensure the community has as much a say in how this server runs as the staff team. Big decisions like world resets will be put up for a vote for all community members. But we do usually go for 9 months to a year per world, updates depending. Ironically, season 5 is the only season to ever achieve this duration.
@@ -239,7 +237,7 @@ This is the world where we host most server events and design our builds. Player
 > Most of the time, no. This is usually against the rules about progression.
 
 **Is there a public marketplace?**
-> As of season 5, we have shops scattered all around the spawn area of the server. Simply purchase your items from the containers and leave your payment in the specified area.
+> As of season 6, there will be a specific shopping district area near spawnpoint. Our currency is diamonds.
 
 **Can I /set home?**
 > As of season 5, yes. However, this feature will disappear in season 6 (the 1.21 update), as we want to encourage vanilla gameplay. From season 6 on, there will be a new command to save the coords of all of your desired locations!
@@ -257,7 +255,7 @@ This is the world where we host most server events and design our builds. Player
 > Please check with our staff team before attempting to use such modifications. Use at your own risk. 
 
 **How often are events?**
-> As of season 5, we host small, spontaneous events whenever the server is relatively populated, me - LanderYT is online and in the mood for it. We apologize for the inconsistency and unpredictability of our events. 
+> We host small, spontaneous events whenever the server is relatively populated, me - LanderYT is online and in the mood for it. We apologize for the inconsistency and unpredictability of our events. 
 > If you're interested in events, get yourself an @Events role in #role-choices to be informed about spontaneous events.
 
 **I found [items], what do I do?**
