@@ -170,7 +170,6 @@ This is the world where we host most server events and design our builds. Player
 * CoreProtect - Adds moderation commands and helps track griefing through logs.
 * DiscordSRV - Allows players to chat ingame with players on Discord. #ingame-chat
 * Essentials - Adds a lot of useful features (mostly to the staff team) such as /smite >:) or /spawn.
-* GiveToken - A plugin exclusive to staff team, allows distribution of event tokens, as of season 5. LanderYT's OWN PLUGIN.
 * GSit - Allows players to sit, lay down and crawl.
 * I'm here, get moving - Stops the world time when no one's online, LanderYT's plugin fork :D.
 * InvisibleFrames - Allows invisible item frames. Shift-right-click to turn an item frame invisible/visible.
