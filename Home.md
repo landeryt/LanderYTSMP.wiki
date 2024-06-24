@@ -76,6 +76,7 @@ Let's kick things off with the server rules.
 * Make sure to add an on/off switch to as many farms as possible.
 * Do not build your base near spawn area. 
 * No unauthorized breaking of blaze spawners.
+* No constant recruitment to teams and/or neighborhoods. Concentrated living space of a big group of individuals should be devoid of item frames, chests, automatic farms and villagers.
 
 ### 2.7. Season 6 spawn regulations
 * Even though season 6 spawn will be modifiable to everyone, it is NOT allowed to build whatever you want. All builds must still go through approval with the staff team.
