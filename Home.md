@@ -113,17 +113,17 @@ There are currently 2 ways to obtain shop permits:
 ##### Random Permit:
 Players will pay diamonds to roll for a permit of their preferred tier. Multiple people can have the same permit if they somehow all get it from the roll. Random permits will have a cooldown of 1 week per player/team.
 * Dirt tier: 5 diamonds
-* Iron tier: 10 diamonds
-* Gold tier: 20 diamonds
-* Diamond tier: 40 diamonds
+* Iron tier: 7 diamonds
+* Gold tier: 15 diamonds
+* Diamond tier: 25 diamonds
 
 ##### Buy It Now (BIN):
 Players can pay a more hefty price for a permit of their choice. Only applies for permits that has yet to be owned by any players. I understand that people might want to sell what they want immediately, so I also have a Buy It Now (BIN) option for shop permits! You can buy any permit you want for a higher price than the random rolls. BIN purchases have a 2-week cooldown.
 
 * Dirt tier: 10 diamonds
 * Iron tier: 20 diamonds
-* Gold tier: 40 diamonds
-* Diamond tier: 100 diamonds. For diamond tier BINs, you may not use this option until 1 month after season 6 launches, for fair-play reasons.
+* Gold tier: 30 diamonds
+* Diamond tier: 50 diamonds. For diamond tier BINs, you may not use this option until 1 month after season 6 launches, for fair-play reasons.
 
 Players are free to trade their permits with one another, however, change of ownership must be reported to me (LanderYT) so I can update the spreadsheet.
 
