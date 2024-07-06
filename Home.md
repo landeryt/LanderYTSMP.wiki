@@ -49,6 +49,7 @@ Let's kick things off with the server rules.
 * Use light/chunk load exploits.
 * Duping machines are not allowed (except for TNT dupers).
 * Lagging the server in any way.
+* Even litematica's Easy Place, map mods' structure/cave viewer and anything that makes the game much much easier than vanilla, will not be allowed.
 
 ### 2.3. No unwanted combat
 * Don’t attack a player without consent to fight.
