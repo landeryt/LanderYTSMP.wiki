@@ -166,20 +166,14 @@ This is the world where we host most server events and design our builds. Player
 
 ### Plugins
 
-* ChatFilter - Prevents players from saying really bad words.
 * CoreProtect - Adds moderation commands and helps track griefing through logs.
 * DiscordSRV - Allows players to chat ingame with players on Discord. #ingame-chat
 * Essentials - Adds a lot of useful features (mostly to the staff team) such as /smite >:) or /spawn.
 * GSit - Allows players to sit, lay down and crawl.
-* I'm here, get moving - Stops the world time when no one's online, LanderYT's plugin fork :D.
+* FreezeHibernate - Stops the world time when no one's online.
 * InvisibleFrames - Allows invisible item frames. Shift-right-click to turn an item frame invisible/visible.
 * LuckPerms - Permissions plugin to have different roles on the server.
-* Multiverse Core - Holds the files for the different worlds. For example: Creative and SMP worlds.
-* Multiverse Inventories - Makes sure inventories are kept separate for the creative and SMP world.
-* Multiverse Portals - Allows us to create portals to travel between multiverse worlds.
-* Multiverse Nether Portals - Disallows the exploit in the creative world where you can transport items via portals into the SMP world.
 * OpenInv - Allows staff team to access offline players' inventories and enderchests.
-* PL-Hide - Hides plugins, which, ironically, are being disclosed here.
 * PlaceholderAPI + ProtocolLib - 2 useful plugins that other plugins depend on.
 * Shopkeepers - Makes custom villager NPCs for special trades.
 * Simple Voice Chat - An optional feature for players interested in proximity chat. [Download](https://modrinth.com/plugin/simple-voice-chat/versions).
@@ -187,7 +181,7 @@ This is the world where we host most server events and design our builds. Player
 * Squaremap - The map plugin for the server. A lightweight Dynmap plugin. [Map here](http://45.143.198.197:25692/).
 * SuperbVote + NuVotifier - Allows voting which help the server be seen by more people, while rewarding voters in the process.
 * Vault - A ton of plugins have this plugin as a dependency.
-* Worldedit + Worldguard - Allows faster modification of the world, exclusive to the owner and admins.
+* FAWE + Worldguard - Allows faster modification of the world, exclusive to the owner and admins.
 
 # 7. FAQ
 
