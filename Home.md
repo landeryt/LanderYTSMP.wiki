@@ -100,7 +100,7 @@ More information about our staff team [here]().
 ---
 # 4. Server Info
 ### 4.1. Joining
-> The server IP (as of now) is `landeryt.enviromc.net` and we are running on and only on Minecraft Java 1.20.1. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://45.143.198.197:25692/) of the server here!
+> The server IP (as of now) is `landeryt.minecraft.best` and we are running on and only on Minecraft Java 1.21. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://landeryt.minecraft.best:7777/) of the server here!
 
 ### 4.2. Shopping district
 > Players submit their build designs in a support ticket on discord, get approved, and pick a spot in spawn area and starts their business. Our only allowed currency is Diamonds.
