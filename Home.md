@@ -178,7 +178,7 @@ This is the world where we host most server events and design our builds. Player
 * Shopkeepers - Makes custom villager NPCs for special trades.
 * Simple Voice Chat - An optional feature for players interested in proximity chat. [Download](https://modrinth.com/plugin/simple-voice-chat/versions).
 * Single Player Sleep - Even though the vanilla gamerule allows this already, this announces the sleeping player, as well as adds the option to cancel the sleep only in special conditions.
-* Squaremap - The map plugin for the server. A lightweight Dynmap plugin. [Map here](http://45.143.198.197:25692/).
+* Squaremap - The map plugin for the server. A lightweight Dynmap plugin. [Map here](http://landeryt.minecraft.best:7777/).
 * SuperbVote + NuVotifier - Allows voting which help the server be seen by more people, while rewarding voters in the process.
 * Vault - A ton of plugins have this plugin as a dependency.
 * FAWE + Worldguard - Allows faster modification of the world, exclusive to the owner and admins.
