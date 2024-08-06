@@ -167,6 +167,7 @@ This is the world where we host most server events and design our builds. Player
 ### Plugins
 
 * CoreProtect - Adds moderation commands and helps track griefing through logs.
+* CustomDiscs - Allows creation of custom music discs, only accessible to specific players.
 * DiscordSRV - Allows players to chat ingame with players on Discord. #ingame-chat
 * Essentials - Adds a lot of useful features (mostly to the staff team) such as /smite >:) or /spawn.
 * GSit - Allows players to sit, lay down and crawl.
