@@ -118,7 +118,7 @@ Players will pay diamonds to roll for a permit of their preferred tier. Multiple
 * Gold tier: 15 diamonds
 * Diamond tier: 25 diamonds
 
-##### Buy It Now (BIN):
+##### Buy It Now (BIN uncontested):
 Players can pay a more hefty price for a permit of their choice. Only applies for permits that has yet to be owned by any players. I understand that people might want to sell what they want immediately, so I also have a Buy It Now (BIN) option for shop permits! You can buy any permit you want for a higher price than the random rolls. BIN purchases have a 2-week cooldown.
 
 * Dirt tier: 10 diamonds
@@ -126,7 +126,12 @@ Players can pay a more hefty price for a permit of their choice. Only applies fo
 * Gold tier: 30 diamonds
 * Diamond tier: 50 diamonds. For diamond tier BINs, you may not use this option until 1 month after season 6 launches, for fair-play reasons.
 
+##### Auction (BIN contested):
+Permits that's pursued by many players shall be auctioned for a certain amount of time. Dirt and Iron permits will have a 3-day long auction, while Gold and Diamond permits will have a 7-day long auction. Starting bid shall be equal to BIN uncontested price, and players have the option to end the auction immediately by paying 4x the starting bid. Players who are on cooldown may not enter the auction. 
+
 Players are free to trade their permits with one another, however, change of ownership must be reported to me (LanderYT) so I can update the spreadsheet.
+
+Each team/alliance may only obtain 2 permits per week.
 
 Players inactive (chatting in discord might keep you off the hook) for no reason for 30 days will lose their right to prevent BIN purchases of their permits. This means if an inactive player owns a permit, you can still BIN it.
 
