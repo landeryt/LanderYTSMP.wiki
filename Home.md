@@ -129,6 +129,8 @@ Players can pay a more hefty price for a permit of their choice. Only applies fo
 ##### Auction (BIN contested):
 Permits that's pursued by many players shall be auctioned for a certain amount of time. Dirt and Iron permits will have a 3-day long auction, while Gold and Diamond permits will have a 7-day long auction. Starting bid shall be equal to BIN uncontested price, and players have the option to end the auction immediately by paying 4x the starting bid. Players who are on cooldown may not enter the auction. 
 
+##### Other shopping district rules:
+
 Players are free to trade their permits with one another, however, change of ownership must be reported to me (LanderYT) so I can update the spreadsheet.
 
 Each team/alliance may only obtain 2 permits per week.
