@@ -18,6 +18,7 @@ Here you will learn how to navigate the discord and the minecraft server. Let's 
 4. [Server Info](https://github.com/landeryt/LanderYTSMP/wiki#4-server-info)  
     4.1. [Joining](https://github.com/landeryt/LanderYTSMP/wiki#41-joining)  
     4.2. [Shopping District](https://github.com/landeryt/LanderYTSMP/wiki#42-shopping-district)  
+    4.3. [Server resource pack and Event items](https://github.com/landeryt/LanderYTSMP/wiki#43-server-resource-pack-and-event-items)  
 5. [Joining the game](https://github.com/landeryt/LanderYTSMP/wiki#5-joining-the-game)  
     5.1. [SMP World](https://github.com/landeryt/LanderYTSMP/wiki#51-smp-world)  
     5.2. [Creative World](https://github.com/landeryt/LanderYTSMP/wiki#52-creative-world)  
