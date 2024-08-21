@@ -105,9 +105,9 @@ More information about our staff team [here]().
 ### 4.2. Shopping district
 > Players submit their build designs in a support ticket on discord, get approved, and pick a spot in spawn area and starts their business. Our only allowed currency is Diamonds.
 
-From season 6 on, the LanderYT SMP will experience an adaptation of [Hermitcraft Season 10](https://hermitcraft.fandom.com/wiki/Season_10)'s Shop Permit system!
+From season 6 on, the LanderYT SMP will experience an adaptation of [Hermitcraft Season 10](https://hermitcraft.fandom.com/wiki/Season_10)'s Shop Permit system! 
 
-List of permits can be seen [here](https://docs.google.com/spreadsheets/d/15pjWgEyWt8_45MFKszeaIddqjlnu6PsV8Gw7qIp0wuw/edit?usp=sharing).
+List of permits can be seen [here](https://docs.google.com/spreadsheets/d/15pjWgEyWt8_45MFKszeaIddqjlnu6PsV8Gw7qIp0wuw/edit?usp=sharing). 
 
 There are currently 2 ways to obtain shop permits:
 
@@ -131,7 +131,7 @@ Permits that's pursued by many players shall be auctioned for a certain amount o
 
 ##### Other shopping district rules:
 
-Players are free to trade their permits with one another, however, change of ownership must be reported to me (LanderYT) so I can update the spreadsheet.
+Players are free to trade their permits with one another, however, change of ownership must be reported to me (LanderYT) so I can update the spreadsheet. You may contact LanderYT for physical permits as shown: 
 
 Each team/alliance may only obtain 2 permits per week.
 
