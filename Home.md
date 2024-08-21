@@ -131,7 +131,7 @@ Permits that's pursued by many players shall be auctioned for a certain amount o
 
 ##### Other shopping district rules:
 
-Players are free to trade their permits with one another, however, change of ownership must be reported to me (LanderYT) so I can update the spreadsheet. You may contact LanderYT for physical permits as shown: 
+Players are free to trade their permits with one another, however, change of ownership must be reported to me (LanderYT) so I can update the spreadsheet. You may contact LanderYT for physical permits as shown: [](https://github.com/landeryt/LanderYTSMP/tree/main/lib/screenshots)
 
 Each team/alliance may only obtain 2 permits per week.
 
