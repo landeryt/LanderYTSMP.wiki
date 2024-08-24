@@ -113,7 +113,7 @@ List of permits can be seen [here](https://docs.google.com/spreadsheets/d/15pjWg
 There are currently 2 ways to obtain shop permits:
 
 ##### Random Permit:
-Players will pay diamonds to roll for a permit of their preferred tier. Multiple people can have the same permit if they somehow all get it from the roll. Random permits will have a cooldown of 1 week per player/team.
+Players will pay diamonds to roll for a permit of their preferred tier. You cannot randomly roll an owned permit. Random permits will have a cooldown of 1 week per player/team.
 * Dirt tier: 5 diamonds
 * Iron tier: 7 diamonds
 * Gold tier: 15 diamonds
