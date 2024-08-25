@@ -137,7 +137,7 @@ Players are free to trade their permits with one another, however, change of own
 
 Each team/alliance may only obtain 2 permits per week.
 
-In case of a player/team rolling an undesired permit, they have the permission to veto/cancel the permit and roll another in 2 days. However, rerolling would count for 2 permits in that week for the team, even if it went to the next week.
+In case of a player/team rolling an undesired permit, they have the permission to veto/cancel the permit and roll another. However, rerolling would count for 2 permits in that week for the team, even if it went to the next week.
 
 Players inactive (chatting in discord might keep you off the hook) for no reason for 30 days will lose their right to prevent BIN purchases of their permits. This means if an inactive player owns a permit, you can still BIN it.
 
