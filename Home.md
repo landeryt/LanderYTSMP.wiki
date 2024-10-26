@@ -142,7 +142,7 @@ In case of a player/team rolling an undesired permit, they have the permission t
 Players inactive (chatting in discord might keep you off the hook) for no reason for 30 days will lose their right to prevent BIN purchases of their permits. This means if an inactive player owns a permit, you can still BIN it.
 
 ### 4.3. Server resource pack and Event items
-#### Server resource pack can be found [here](https://drive.google.com/file/d/1fQN8Nc4FrlDMkEJbOMBZoAx5uzn40fmc/view?usp=sharing).   
+#### Server resource pack can be found [here](https://drive.google.com/file/d/1o9YViCvvQUkNdm34xpXkHHhprFr_KHbM/view?usp=sharing).   
 
 [Tutorial](https://github.com/landeryt/LanderYTSMP/blob/main/lib/text/packTutorial.md):  
 
