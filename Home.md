@@ -187,11 +187,9 @@ This is the world where we host most server events and design our builds. Player
 ### Plugins
 
 * CoreProtect - Adds moderation commands and helps track griefing through logs.
-* CustomDiscs - Allows creation of custom music discs, only accessible to specific players.
 * DiscordSRV - Allows players to chat ingame with players on Discord. #ingame-chat
 * Essentials - Adds a lot of useful features (mostly to the staff team) such as /smite >:) or /spawn.
 * GSit - Allows players to sit, lay down and crawl.
-* FreezeHibernate - Stops the world time when no one's online.
 * InvisibleFrames - Allows invisible item frames. Shift-right-click to turn an item frame invisible/visible.
 * LuckPerms - Permissions plugin to have different roles on the server.
 * OpenInv - Allows staff team to access offline players' inventories and enderchests.
@@ -200,6 +198,7 @@ This is the world where we host most server events and design our builds. Player
 * Simple Voice Chat - An optional feature for players interested in proximity chat. [Download](https://modrinth.com/plugin/simple-voice-chat/versions).
 * Single Player Sleep - Even though the vanilla gamerule allows this already, this announces the sleeping player, as well as adds the option to cancel the sleep only in special conditions.
 * Squaremap - The map plugin for the server. A lightweight Dynmap plugin. [Map here](http://landeryt.minecraft.best:7777/).
+* [Status](https://modrinth.com/mod/status) - Displays whether you are open or DND, recording, streaming, etc... in the tab list.
 * SuperbVote + NuVotifier - Allows voting which help the server be seen by more people, while rewarding voters in the process.
 * Vault - A ton of plugins have this plugin as a dependency.
 * FAWE + Worldguard - Allows faster modification of the world, exclusive to the owner and admins.
@@ -207,7 +206,7 @@ This is the world where we host most server events and design our builds. Player
 # 7. FAQ
 
 **What version is the server on?**
-> 1.21.
+> 1.21. or 1.21.1.
 
 **What is the server difficulty?**
 > Hard mode. This ensures villagers have a 100% cure rate, as well as some other minor details.
@@ -239,7 +238,7 @@ This is the world where we host most server events and design our builds. Player
 > Furthermore, seeing as we don't support ViaVersion, unless it's a major update or an important minor update, we won't tinker with the new versions.
 
 **When/How often do you reset the world?**
-> We are a community-driven survival game. We want to ensure the community has as much a say in how this server runs as the staff team. Big decisions like world resets will be put up for a vote for all community members. But we do usually go for 9 months to a year per world, updates depending. Ironically, season 5 is the only season to ever achieve this duration.
+> We are a community-driven survival game. We want to ensure the community has as much a say in how this server runs as the staff team. Big decisions like world resets will be put up for a vote for all community members. But we do usually go for 9 months to a year per world, updates depending. Ironically, season 5 is the only season to ever achieve this duration. Now we are going strong in season 6!
 
 **My friend would like to join, what do I do?**
 > If one of your friends are interested in joining, invite them to our discord server and guide them with the application procedures. Otherwise, they can contact the staff team and we are more than happy to help :D.
@@ -248,7 +247,7 @@ This is the world where we host most server events and design our builds. Player
 > Maybe. It really depends on the severity of your offense. We feel MOSTLY everyone has the opportunity to change and grow and are willing to hear you out.
 
 **Is there a public XP farm?**
-> As of season 5, you can go to the end dimension and use our public enderman farm!
+> When the end opens in season 6, there will be.
 
 **Can I make my farm public?**
 > Most of the time, no. This is usually against the rules about progression.
@@ -257,7 +256,7 @@ This is the world where we host most server events and design our builds. Player
 > As of season 6, there will be a specific shopping district area near spawnpoint. Our currency is diamonds.
 
 **Can I /set home?**
-> As of season 5, yes. However, this feature will disappear in season 6 (the 1.21 update), as we want to encourage vanilla gameplay. From season 6 on, there will be a new command to save the coords of all of your desired locations!
+> As of season 5, yes. However, this feature will disappear in season 6 (the 1.21 update), as we want to encourage vanilla gameplay.
 
 **Are we allowed to use TNT, sand, string, carpet... dupers?**
 > Dupers that do not give any saveable items are allowed, but please do not leave your TNT dupers running non-stop, they do cause lag.
