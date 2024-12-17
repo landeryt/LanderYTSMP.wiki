@@ -46,6 +46,7 @@ Let's kick things off with the server rules.
 ### 2.2. No abuse
 * Use hacked clients.
 * Abuse any game bugs, hacks or exploits that may make the game easier.
+* Easy place in Litematica is not allowed.
 * X-raying and math-raying.
 * Use light/chunk load exploits.
 * Duping machines are not allowed (except for TNT dupers).
