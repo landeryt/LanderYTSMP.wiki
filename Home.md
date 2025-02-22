@@ -143,9 +143,9 @@ In case of a player/team rolling an undesired permit, they have the permission t
 Players inactive (chatting in discord might keep you off the hook) for no reason for 30 days will lose their right to prevent BIN purchases of their permits. This means if an inactive player owns a permit, you can still BIN it.
 
 ### 4.3. Server resource pack and Event items
-#### Server resource pack can be found [here](https://drive.google.com/file/d/1wvvRyLw5GgUMocejy0xzdsaRad6fBeVR/view?usp=sharing).   
+#### Server resource pack can be found down below.  
 
-[Tutorial](https://github.com/landeryt/LanderYTSMP/blob/main/lib/text/packTutorial.md):  
+[Tutorial and link](https://github.com/landeryt/LanderYTSMP/blob/main/lib/text/packTutorial.md):  
 
 #### Event items
 When you participate in server events, you will receive Event Coins, which will be used to buy various cosmetics on the server, or trade out for a few diamonds! The event trader is located on top of the central shopping district tower.
