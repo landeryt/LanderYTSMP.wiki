@@ -120,9 +120,7 @@ Players are free to trade their permits with one another, however, change of own
 
 Each team/alliance may only obtain 2 permits per week.
 
-In case of a player/team rolling an undesired permit, they have the permission to veto/cancel the permit and roll another. However, rerolling would count for 2 permits in that week for the team, even if it went to the next week.
-
-Players inactive (chatting in discord might keep you off the hook) for no reason for 30 days will lose their right to prevent BIN purchases of their permits. This means if an inactive player owns a permit, you can still BIN it.
+Players inactive (chatting in discord might keep you off the hook) for no reason for 30 days will lose their right to prevent BIN purchases of their permits. This means if an inactive player owns a permit, you can still buy it.
 
 ### 4.3. Server resource pack and Event items
 #### Server resource pack can be found down below.  
@@ -136,7 +134,7 @@ When you participate in server events, you will receive Event Coins, which will 
 # 5. Joining The Game
 After logging onto the server for the first time, here are a couple more things to bear in mind.
 ### 5.1. SMP World
-When season 6 rolls around, the overworld and the nether will be opened immediately, the end will remain closed for some time to prepare for the server dragon fight. One big change of season 6 is that /spawn will remain the only useful command. This is an effort from us to encourage more vanilla gameplay. Season 6 spawn no longer has build protection.
+When season 7 rolls around, the nether and end will remain closed. One big feature of our server is that /spawn will remain the only useful command. This is an effort from us to encourage more vanilla gameplay.
 
 ### 5.2. Creative World
 This is the world where we host most server events and design our builds. Players have creative mode here and they can experiment with certain builds and styles before tackling it in the survival world. Please do not attempt to lag the server in the creative world, or abuse of any kind.
@@ -156,7 +154,6 @@ This is the world where we host most server events and design our builds. Player
 * Coordinates HUD - Adds coordinates and a clock to a player's action bar.
 * Custom nether portals - Players are able to ignite nether portals with any shape and size they’d like (at least 10 obby), along with crying obsidian support.
 * Fast leaf decay
-* Fishing Extended - Enhances the fishing experience with a bigger variety of loot, but nothing gamebreaking.
 * More mob heads - Most mobs have a chance to drop their own head on combat death. See the rates [here](https://wiki.vanillatweaks.net/More_Mob_Heads).
 * Nether portal coords - Helps calculate and convert nether to overworld coordinates and vice versa.
 * Player head drops - Players drop their own head on PvP deaths, even against themselves!
@@ -169,19 +166,17 @@ This is the world where we host most server events and design our builds. Player
 
 ### Plugins
 
+* AdvancedPortals - Allows travelling between Creative and Survival server.
 * CoreProtect - Adds moderation commands and helps track griefing through logs.
 * DiscordSRV - Allows players to chat ingame with players on Discord. #ingame-chat
 * Essentials - Adds a lot of useful features (mostly to the staff team) such as /smite >:) or /spawn.
 * GSit - Allows players to sit, lay down and crawl.
-* InvisibleFrames - Allows invisible item frames. Shift-right-click to turn an item frame invisible/visible.
 * LuckPerms - Permissions plugin to have different roles on the server.
 * OpenInv - Allows staff team to access offline players' inventories and enderchests.
 * PlaceholderAPI + ProtocolLib - 2 useful plugins that other plugins depend on.
 * Shopkeepers - Makes custom villager NPCs for special trades.
 * Simple Voice Chat - An optional feature for players interested in proximity chat. [Download](https://modrinth.com/plugin/simple-voice-chat/versions).
-* Single Player Sleep - Even though the vanilla gamerule allows this already, this announces the sleeping player, as well as adds the option to cancel the sleep only in special conditions.
 * Squaremap - The map plugin for the server. A lightweight Dynmap plugin. [Map here](http://landeryt.minecraft.best:7777/).
-* [Status](https://modrinth.com/mod/status) - Displays whether you are open or DND, recording, streaming, etc... in the tab list.
 * SuperbVote + NuVotifier - Allows voting which help the server be seen by more people, while rewarding voters in the process.
 * Vault - A ton of plugins have this plugin as a dependency.
 * FAWE + Worldguard - Allows faster modification of the world, exclusive to the owner and admins.
@@ -189,7 +184,7 @@ This is the world where we host most server events and design our builds. Player
 # 7. FAQ
 
 **What version is the server on?**
-> 1.21. or 1.21.1.
+> 1.21.8
 
 **What is the server difficulty?**
 > Hard mode. This ensures villagers have a 100% cure rate, as well as some other minor details.
@@ -221,7 +216,7 @@ This is the world where we host most server events and design our builds. Player
 > Furthermore, seeing as we don't support ViaVersion, unless it's a major update or an important minor update, we won't tinker with the new versions.
 
 **When/How often do you reset the world?**
-> We are a community-driven survival game. We want to ensure the community has as much a say in how this server runs as the staff team. Big decisions like world resets will be put up for a vote for all community members. But we do usually go for 9 months to a year per world, updates depending. Ironically, season 5 is the only season to ever achieve this duration. Now we are going strong in season 6!
+> We are a community-driven survival game. We want to ensure the community has as much a say in how this server runs as the staff team. Big decisions like world resets will be put up for a vote for all community members. But we do usually go for 9 months to a year per world, updates depending.
 
 **My friend would like to join, what do I do?**
 > If one of your friends are interested in joining, invite them to our discord server and guide them with the application procedures. Otherwise, they can contact the staff team and we are more than happy to help :D.
@@ -230,7 +225,7 @@ This is the world where we host most server events and design our builds. Player
 > Maybe. It really depends on the severity of your offense. We feel MOSTLY everyone has the opportunity to change and grow and are willing to hear you out.
 
 **Is there a public XP farm?**
-> When the end opens in season 6, there will be.
+> We will work on a dungeon farm as soon as possible at first.
 
 **Can I make my farm public?**
 > Most of the time, no. This is usually against the rules about progression.
@@ -239,7 +234,7 @@ This is the world where we host most server events and design our builds. Player
 > As of season 6, there will be a specific shopping district area near spawnpoint. Our currency is diamonds.
 
 **Can I /set home?**
-> As of season 5, yes. However, this feature will disappear in season 6 (the 1.21 update), as we want to encourage vanilla gameplay.
+> No, this feature is no longer.
 
 **Are we allowed to use TNT, sand, string, carpet... dupers?**
 > Dupers that do not give any saveable items are allowed, but please do not leave your TNT dupers running non-stop, they do cause lag.
