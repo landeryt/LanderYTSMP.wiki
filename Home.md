@@ -92,7 +92,7 @@ Let's kick things off with the server rules.
 
 # 3. Staff Team & Support
 ### 3.1. Staff Team
-> We used to have a lot more staff members before the server became whitelisted. Currently, at the top we have me - LanderYT, the owner. We also got a moderator - shallowcreek. Finally, we also have some honorary members such as Mina or Red.
+> We used to have a lot more staff members before the server became whitelisted. Currently, at the top we have me - LanderYT, the owner. Right below, we have Macky as the newly promoted admin! We also got a few moderators - shallowcreek, Athena and Viv. Finally, we got Motas as our newest trainee.
 
 More information about our staff team [here]().
 
