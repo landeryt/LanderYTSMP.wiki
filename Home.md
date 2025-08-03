@@ -81,8 +81,8 @@ Let's kick things off with the server rules.
 * No unauthorized breaking of blaze spawners.
 * No constant recruitment to teams and/or neighborhoods. Concentrated living space of a big group of individuals should be devoid of item frames, chests, automatic farms and villagers.
 
-### 2.7. Season 6 spawn regulations
-* Even though season 6 spawn will be modifiable to everyone, it is NOT allowed to build whatever you want. All builds must still go through approval with the staff team.
+### 2.7. Spawn regulations
+* Even though spawn will be modifiable to everyone, it is NOT allowed to build whatever you want. All builds must still go through approval with the staff team.
 * No digging around unless you have an authorized free pass.
 * No breaking or placing blocks during spawn events.
 * No breaking into buildings or places.
