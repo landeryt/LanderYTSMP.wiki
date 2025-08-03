@@ -102,7 +102,7 @@ More information about our staff team [here]().
 ---
 # 4. Server Info
 ### 4.1. Joining
-> The server IP (as of now) is `landeryt.minecraft.best` and we are running on and only on Minecraft Java 1.21. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://landeryt.minecraft.best:7777/) of the server here!
+> The server IP (as of now) is `landeryt.minecraft.best` and we are running on and only on Minecraft Java 1.21.8. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://landeryt.minecraft.best:7777/) of the server here!
 
 ### 4.2. Shopping district
 > Players submit their build designs in a support ticket on discord, get approved, and pick a spot in spawn area and starts their business. Our only allowed currency is Diamonds.
@@ -111,25 +111,7 @@ From season 6 on, the LanderYT SMP will experience an adaptation of [Hermitcraft
 
 List of permits can be seen [here](https://docs.google.com/spreadsheets/d/15pjWgEyWt8_45MFKszeaIddqjlnu6PsV8Gw7qIp0wuw/edit?usp=sharing). 
 
-There are currently 2 ways to obtain shop permits:
-
-##### Random Permit:
-Players will pay diamonds to roll for a permit of their preferred tier. You cannot randomly roll an owned permit. Random permits will have a cooldown of 1 week per player/team.
-* Dirt tier: 5 diamonds
-* Iron tier: 7 diamonds
-* Gold tier: 15 diamonds
-* Diamond tier: 25 diamonds
-
-##### Buy It Now (BIN uncontested):
-Players can pay a more hefty price for a permit of their choice. Only applies for permits that has yet to be owned by any players. I understand that people might want to sell what they want immediately, so I also have a Buy It Now (BIN) option for shop permits! You can buy any permit you want for a higher price than the random rolls. BIN purchases have a 2-week cooldown.
-
-* Dirt tier: 10 diamonds
-* Iron tier: 20 diamonds
-* Gold tier: 30 diamonds
-* Diamond tier: 50 diamonds. For diamond tier BINs, you may not use this option until 1 month after season 6 launches, for fair-play reasons.
-
-##### Auction (BIN contested):
-Permits that's pursued by many players shall be auctioned for a certain amount of time. Dirt and Iron permits will have a 3-day long auction, while Gold and Diamond permits will have a 7-day long auction. Starting bid shall be equal to BIN uncontested price, and players have the option to end the auction immediately by paying 4x the starting bid. Players who are on cooldown may not enter the auction. 
+_Shopping district regulations are currently in the works!_
 
 ##### Other shopping district rules:
 
