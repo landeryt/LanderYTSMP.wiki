@@ -153,9 +153,13 @@ This is the world where we host most server events and design our builds. Player
 * Armor statues - Adds a unique book to the game, which allows players to alter the properties of armor stands in survival. [Tutorial](https://www.youtube.com/watch?v=nV9-_RacnoI).
 * Coordinates HUD - Adds coordinates and a clock to a player's action bar.
 * Custom nether portals - Players are able to ignite nether portals with any shape and size they’d like (at least 10 obby), along with crying obsidian support.
-* Fast leaf decay
+* Cauldron Concrete + Cauldron Mud - Helps speed up the process of making those.
+* Double shulker shells - Self-explanatory
+* Fast leaf decay 
 * More mob heads - Most mobs have a chance to drop their own head on combat death. See the rates [here](https://wiki.vanillatweaks.net/More_Mob_Heads).
+* Miniblocks - Most blocks can now have their mini head version using a stonecutter.
 * Nether portal coords - Helps calculate and convert nether to overworld coordinates and vice versa.
+* Painting picker - Players can choose which painting they want using the stonecutter.
 * Player head drops - Players drop their own head on PvP deaths, even against themselves!
 * Real time clock - Displays current ingame time.
 * Straight to shapeless - Certain items such as bread or paper can be crafted in the 2x2 crafting menu.
@@ -231,7 +235,7 @@ This is the world where we host most server events and design our builds. Player
 > Most of the time, no. This is usually against the rules about progression.
 
 **Is there a public marketplace?**
-> As of season 6, there will be a specific shopping district area near spawnpoint. Our currency is diamonds.
+> As of season 7, there will be a specific shopping district area near spawnpoint. Our currency is diamonds.
 
 **Can I /set home?**
 > No, this feature is no longer.
