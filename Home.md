@@ -206,7 +206,7 @@ This is the world where we host most server events and design our builds. Player
 > Currently, random tick speed is set to 4. 
 
 **What is the mob despawn Radius?**
-> 128 hard, 32 soft. 
+> 128 hard, 32 soft (vertically, it's 80 horizontally)
 
 **Can I have the world seed?**
 > No, this is a survival server, knowing the seed would not be fair to everyone! Knowing the seed could be exploited to gain resources unfairly.
