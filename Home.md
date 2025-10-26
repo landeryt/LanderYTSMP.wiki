@@ -118,6 +118,8 @@ _Shopping district regulations are currently in the works!_
 Players are free to trade their permits with one another, however, change of ownership must be reported to me (LanderYT) so I can update the spreadsheet. You may contact LanderYT for physical permits as shown: 
 ![permits](https://github.com/landeryt/LanderYTSMP/blob/main/lib/screenshots/permits.png)
 
+Players may not buy out a shop, they should make a custom request if possible.
+
 Each team/alliance may only obtain 2 permits per week.
 
 Players inactive (chatting in discord might keep you off the hook) for no reason for 30 days will lose their right to prevent BIN purchases of their permits. This means if an inactive player owns a permit, you can still buy it.
