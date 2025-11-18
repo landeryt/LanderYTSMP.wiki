@@ -75,7 +75,7 @@ Let's kick things off with the server rules.
 * Do not build portal-based farms of any kind, unless you own specific shop permits and given permission to. 
 * No big raid farms, shulker farms (apart from shulker permit owner) or afk fishing farms.
 * Do not attempt to speedrun the game, it's ugly.
-* Do not build too close to someone else's base without permission. 
+* Do not build too close to someone else's base without permission. (minimum 300 blocks away) 
 * Make sure to add an on/off switch to as many farms as possible.
 * Do not build your base near spawn area, minimum 500 blocks away, but it is encouraged to be more. 
 * No unauthorized breaking of blaze spawners.
