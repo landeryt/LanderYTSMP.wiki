@@ -115,7 +115,10 @@ _Shopping district regulations are currently in the works!_
 
 ##### Other shopping district rules:
 
-Players are free to trade their permits with one another, however, change of ownership must be reported to the staff team. You may contact staff for physical permits as shown: 
+You can't sell your permit, you can transfer ownership to someone or let staff know that you no longer want the permit. Staff needs to be notified in this case so that the spreadsheet can change and a new permit can be made. 
+
+
+You may contact staff for physical permits as shown: 
 ![permits](https://github.com/landeryt/LanderYTSMP/blob/main/lib/screenshots/permits.png)
 
 Players may not buy out a shop, they should make a custom request if possible.
@@ -124,6 +127,7 @@ Each team/alliance may only obtain 2 permits per week, whereas each solo player 
 
 On the spreadsheet, shops can remain at different states:
 - White: newly bought, nothing happened
+- Blue: extension granted
 - Purple: shop payment handed in and permit given
 - Green: shop is good to go
 - Yellow: shop is missing some details and are scheduled for sale in the future
@@ -141,7 +145,7 @@ When you participate in server events, you will receive Event Coins, which will 
 # 5. Joining The Game
 After logging onto the server for the first time, here are a couple more things to bear in mind.
 ### 5.1. SMP World
-When season 7 rolls around, the nether and end will remain closed. One big feature of our server is that /spawn will remain the only useful command. This is an effort from us to encourage more vanilla gameplay.
+One big feature of our server is that /spawn will remain the only useful command. This is an effort from us to encourage more vanilla gameplay.
 
 ### 5.2. Creative World
 This is the world where we host most server events and design our builds. Players have creative mode here and they can experiment with certain builds and styles before tackling it in the survival world. Please do not attempt to lag the server in the creative world, or abuse of any kind.
@@ -152,7 +156,7 @@ This is the world where we host most server events and design our builds. Player
 
 # 6. Plugins and Datapacks
 
-> That's right, this is what you have been waiting for. As of season 5, here are all of our plugins and datapacks. This list is subject to change occasionally.
+> That's right, this is what you have been waiting for. As of season 7, here are all of our plugins and datapacks. This list is subject to change occasionally.
 
 ### Datapacks
 * AFK display - Grays out the player's nametag when they are AFK.
@@ -171,7 +175,7 @@ This is the world where we host most server events and design our builds. Player
 * Real time clock - Displays current ingame time.
 * Straight to shapeless - Certain items such as bread or paper can be crafted in the 2x2 crafting menu.
 * Track statistics/track raw statistics - Tracks a lot more statistics than the vanilla client offers. Currently only used for displaying deaths in TAB.
-* Unlock all recipes - Players can find crafting recipes for all items immediately on join.
+- ~~Test~~
 * Universal Dye - Allows a player to dye any dyeable block to another colour, even if it's already another colour.
 * Wandering trades, hermit edition - Wandering traders offer not only mini block heads but also hermit heads.
 
