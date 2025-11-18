@@ -92,7 +92,7 @@ Let's kick things off with the server rules.
 
 # 3. Staff Team & Support
 ### 3.1. Staff Team
-> We used to have a lot more staff members before the server became whitelisted. Currently, at the top we have me - LanderYT, the owner. Right below, we have Macky as the newly promoted admin! We also got a few moderators - shallowcreek, Athena and Viv. Finally, we got Motas as our newest trainee.
+> We used to have a lot more staff members before the server became whitelisted. Currently, at the top we have me - LanderYT, the owner. Right below, we have Macky as the newly promoted admin! We also got a few moderators - Motas, Athena and Viv. Finally, we got UnaecO as our newest trainee.
 
 More information about our staff team [here]().
 
@@ -102,7 +102,7 @@ More information about our staff team [here]().
 ---
 # 4. Server Info
 ### 4.1. Joining
-> The server IP (as of now) is `landeryt.minecraft.best` and we are running on and only on Minecraft Java 1.21.8. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://landeryt.minecraft.best:7777/) of the server here!
+> The server IP (as of now) is `landeryt.minecraft.best` and we are running on and only on Minecraft Java 1.21.10. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://landeryt.minecraft.best:7777/) of the server here!
 
 ### 4.2. Shopping district
 > Players submit their build designs in a support ticket on discord, get approved, and pick a spot in spawn area and starts their business. Our only allowed currency is Diamonds.
@@ -115,14 +115,19 @@ _Shopping district regulations are currently in the works!_
 
 ##### Other shopping district rules:
 
-Players are free to trade their permits with one another, however, change of ownership must be reported to me (LanderYT) so I can update the spreadsheet. You may contact LanderYT for physical permits as shown: 
+Players are free to trade their permits with one another, however, change of ownership must be reported to the staff team. You may contact staff for physical permits as shown: 
 ![permits](https://github.com/landeryt/LanderYTSMP/blob/main/lib/screenshots/permits.png)
 
 Players may not buy out a shop, they should make a custom request if possible.
 
-Each team/alliance may only obtain 2 permits per week.
+Each team/alliance may only obtain 2 permits per week, whereas each solo player can only obtain 1 per week. The counter resets every weekend. 
 
-Players inactive (chatting in discord might keep you off the hook) for no reason for 30 days will lose their right to prevent BIN purchases of their permits. This means if an inactive player owns a permit, you can still buy it.
+On the spreadsheet, shops can remain at different states:
+- White: newly bought, nothing happened
+- Purple: shop payment handed in and permit given
+- Green: shop is good to go
+- Yellow: shop is missing some details and are scheduled for sale in the future
+- Red: shop permit is for sale
 
 ### 4.3. Server resource pack and Event items
 #### Server resource pack can be found down below.  
