@@ -139,9 +139,9 @@ On the spreadsheet, shops can remain at different states:
 [Tutorial and link](https://github.com/landeryt/LanderYTSMP/blob/main/lib/text/packTutorial.md):  
 
 #### Event items
-When you participate in server events, you will receive Event Coins, which will be used to buy various cosmetics on the server, or trade out for a few diamonds! The event trader is located on top of the central shopping district tower.
+When you participate in server events, you will receive Event Coins, which will be used to buy various cosmetics on the server, or trade out for a few diamonds! The event trader is located in the event house slightly west of spawn island. 
 
-![eventTrader](https://github.com/landeryt/LanderYTSMP/blob/main/lib/screenshots/eventTrader.png)
+~~![eventTrader](https://github.com/landeryt/LanderYTSMP/blob/main/lib/screenshots/eventTrader.png)~~
 # 5. Joining The Game
 After logging onto the server for the first time, here are a couple more things to bear in mind.
 ### 5.1. SMP World
