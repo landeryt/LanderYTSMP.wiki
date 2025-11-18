@@ -167,6 +167,7 @@ This is the world where we host most server events and design our builds. Player
 * Cauldron Concrete + Cauldron Mud - Helps speed up the process of making those.
 * Double shulker shells - Self-explanatory
 * Fast leaf decay 
+* Fishing extended - Makes fishing slightly more enjoyable, custom made by LanderYT
 * More mob heads - Most mobs have a chance to drop their own head on combat death. See the rates [here](https://wiki.vanillatweaks.net/More_Mob_Heads).
 * Miniblocks - Most blocks can now have their mini head version using a stonecutter.
 * Nether portal coords - Helps calculate and convert nether to overworld coordinates and vice versa.
@@ -175,7 +176,7 @@ This is the world where we host most server events and design our builds. Player
 * Real time clock - Displays current ingame time.
 * Straight to shapeless - Certain items such as bread or paper can be crafted in the 2x2 crafting menu.
 * Track statistics/track raw statistics - Tracks a lot more statistics than the vanilla client offers. Currently only used for displaying deaths in TAB.
-- ~~Test~~
+* ~~Unlock all recipes - Unlocks all recipes immediately on joining~~
 * Universal Dye - Allows a player to dye any dyeable block to another colour, even if it's already another colour.
 * Wandering trades, hermit edition - Wandering traders offer not only mini block heads but also hermit heads.
 
@@ -184,7 +185,7 @@ This is the world where we host most server events and design our builds. Player
 * AdvancedPortals - Allows travelling between Creative and Survival server.
 * CoreProtect - Adds moderation commands and helps track griefing through logs.
 * DiscordSRV - Allows players to chat ingame with players on Discord. #ingame-chat
-* Essentials - Adds a lot of useful features (mostly to the staff team) such as /smite >:) or /spawn.
+* Essentials - Adds a lot of useful quality of life features. 
 * GSit - Allows players to sit, lay down and crawl.
 * LuckPerms - Permissions plugin to have different roles on the server.
 * OpenInv - Allows staff team to access offline players' inventories and enderchests.
@@ -199,7 +200,7 @@ This is the world where we host most server events and design our builds. Player
 # 7. FAQ
 
 **What version is the server on?**
-> 1.21.8
+> 1.21.10
 
 **What is the server difficulty?**
 > Hard mode. This ensures villagers have a 100% cure rate, as well as some other minor details.
