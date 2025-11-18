@@ -46,12 +46,12 @@ Let's kick things off with the server rules.
 ### 2.2. No abuse
 * Use hacked clients.
 * Abuse any game bugs, hacks or exploits that may make the game easier.
-* Easy place in Litematica is not allowed.
+* ~~Easy place in Litematica is not allowed.~~
 * X-raying and math-raying.
 * Use light/chunk load exploits.
 * Duping machines are not allowed (except for TNT dupers).
 * Lagging the server in any way.
-* Even litematica's Easy Place, map mods' structure/cave viewer and anything that makes the game much much easier than vanilla, will not be allowed.
+* Map mods' structure/cave viewer and anything that makes the game much much easier than that aren't allowed. 
 
 ### 2.3. No unwanted combat
 * Don’t attack a player without consent to fight.
@@ -60,7 +60,7 @@ Let's kick things off with the server rules.
 ### 2.4. No property damage
 * Do not borrow items from players without permission.
 * Do not temporarily take a item from a shop and then replacing it.
-* No theft of any kind, even if it's abandoned.
+* No theft of any kind, even if it's abandoned. We are a worldwide server, please do not assume a place is abandoned if you don't see anyone living there. 
 * Do not use people's amenities such as farms, villagers or resources without permission. Note: Breaking and replanting crops are allowed.
 * Do not grief or cause property damage of any kind without permission.
 * No unauthorized modification of spawn area. Anyone interested in constructing a building at spawn must get permission from the staff team.
@@ -72,12 +72,12 @@ Let's kick things off with the server rules.
 * Follow the [shopping district](https://github.com/landeryt/LanderYTSMP/wiki#42-shopping-district) rules for more!
 
 ### 2.6. Gameplay rules
-* Do not build portal-based farms of any kind.
-* No big raid farms, shulker farms or afk fishing farms.
+* Do not build portal-based farms of any kind, unless you own specific shop permits and given permission to. 
+* No big raid farms, shulker farms (apart from shulker permit owner) or afk fishing farms.
 * Do not attempt to speedrun the game, it's ugly.
 * Do not build too close to someone else's base without permission. 
 * Make sure to add an on/off switch to as many farms as possible.
-* Do not build your base near spawn area. 
+* Do not build your base near spawn area, minimum 500 blocks away, but it is encouraged to be more. 
 * No unauthorized breaking of blaze spawners.
 * No constant recruitment to teams and/or neighborhoods. Concentrated living space of a big group of individuals should be devoid of item frames, chests, automatic farms and villagers.
 
