@@ -102,14 +102,14 @@ More information about our staff team [here]().
 ---
 # 4. Server Info
 ### 4.1. Joining
-> The server IP (as of now) is `landeryt.minecraft.best` and we are running on and only on Minecraft Java 1.21.10. You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://landeryt.minecraft.best:7777/) of the server here!
+> The server IP (as of now) is `landeryt.minecraft.best` and we are running on and only on Minecraft Java 26.1.2 (as of August 5th 2026). You need an official Minecraft account to join our server. We also have a squaremap (dynmap) [map](http://landeryt.minecraft.best:7777/) of the server here!
 
 ### 4.2. Shopping district
 > Players submit their build designs in a support ticket on discord, get approved, and pick a spot in spawn area and starts their business. Our only allowed currency is Diamonds.
 
 From season 6 on, the LanderYT SMP will experience an adaptation of [Hermitcraft Season 10](https://hermitcraft.fandom.com/wiki/Season_10)'s Shop Permit system! 
 
-List of permits can be seen [here](https://docs.google.com/spreadsheets/d/15pjWgEyWt8_45MFKszeaIddqjlnu6PsV8Gw7qIp0wuw/edit?usp=sharing). 
+List of permits can be seen [here](https://docs.google.com/spreadsheets/d/1Mq32X-VzP3kHvCG2ANxRsMR7hPoR3eGfMnNAGyv2pXg/edit?gid=0#gid=0). 
 
 _Shopping district regulations are currently in the works!_
 
@@ -123,9 +123,9 @@ You may contact staff for physical permits as shown:
 
 Players may not buy out a shop, they should make a custom request if possible.
 
-Each team/alliance may only obtain 2 permits per week, whereas each solo player can only obtain 1 per week. The counter resets every weekend. 
+Each team/alliance may only obtain 1 permit per week. The counter resets every weekend. 
 
-On the spreadsheet, shops can remain at different states:
+On the spreadsheet, shops can remain at different states: (outdated)
 - White: newly bought, nothing happened
 - Blue: extension granted
 - Purple: shop payment handed in and permit given
@@ -200,7 +200,7 @@ This is the world where we host most server events and design our builds. Player
 # 7. FAQ
 
 **What version is the server on?**
-> 1.21.10
+> 26.1.2, as of August 5th, 2026
 
 **What is the server difficulty?**
 > Hard mode. This ensures villagers have a 100% cure rate, as well as some other minor details.
@@ -215,7 +215,7 @@ This is the world where we host most server events and design our builds. Player
 > Please check out the #donations channel on our server.
 
 **What is the random tick speed?**
-> Currently, random tick speed is set to 4. 
+> Currently, random tick speed is set to 3. 
 
 **What is the mob despawn Radius?**
 > 128 hard, 32 soft (vertically, it's 80 horizontally)
@@ -259,13 +259,13 @@ This is the world where we host most server events and design our builds. Player
 > You are allowed to use an auto clicker for AFK farms, but not one that auto targets, during any games or events or against other players.
 
 **How do I become a staff member?**
-> Check out #join-staff on discord.
+> Check out #staff-and-applications on discord.
 
 **Can I use [insert-name] mod/client?**
 > Please check with our staff team before attempting to use such modifications. Use at your own risk. 
 
 **How often are events?**
-> We host small, spontaneous events whenever the server is relatively populated, me - LanderYT is online and in the mood for it. We apologize for the inconsistency and unpredictability of our events. 
+> We host small, spontaneous events whenever the server is relatively populated, me - LanderYT or Colg_ is online and in the mood for it. We apologize for the inconsistency and unpredictability of our events. 
 > If you're interested in events, get yourself an @Events role in #role-choices to be informed about spontaneous events.
 
 **I found [items], what do I do?**
