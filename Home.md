@@ -92,7 +92,7 @@ Let's kick things off with the server rules.
 
 # 3. Staff Team & Support
 ### 3.1. Staff Team
-> We used to have a lot more staff members before the server became whitelisted. Currently, at the top we have me - LanderYT, the owner. Right below, we have Macky as the newly promoted admin! We also got a few moderators - Motas, Athena and Viv. Finally, we got UnaecO as our newest trainee.
+> We used to have a lot more staff members before the server became whitelisted. Currently, at the top we have me - LanderYT, the owner. Right below, we have Macky as the newly promoted admin! We also got a moderator - Athena. Finally, we got ItsZwitch as our newest trainee.
 
 More information about our staff team [here]().
 
